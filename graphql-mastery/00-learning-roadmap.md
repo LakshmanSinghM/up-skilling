@@ -163,3 +163,5 @@ graphql-mastery/
 ├── 19-glossary.md                      # Industry terminology and quick definitions
 └── diagrams/                           # Visual architecture models and sequence flows
 ```
+
+// continue furthur tomorrow with the graphql basics
