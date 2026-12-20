@@ -6,6 +6,10 @@ Welcome to the **System Design Mastery Handbook**. This guide is structured to t
 
 ## Table of Contents
 
+* [00. System Design Fundamentals (30 Core Concepts)](./00_system_design_fundamentals.md)
+  * Networking & APIs: Client-Server, IP, DNS, Proxies, Latency, HTTP/HTTPS, REST vs GraphQL
+  * Scaling & Databases: SQL vs NoSQL, Vertical/Horizontal Scaling, Load Balancers, Indexing, Replication, Sharding, Caching, Denormalization
+  * Distributed Systems: CAP Theorem, Blob Storage, CDN, WebSockets, Webhooks, Microservices, Message Queues, Rate Limiting, API Gateways, Idempotency
 * [01. LinkedIn System Design](./01_linkedin.md)
   * Functional/Non-Functional Requirements & Scale Estimations
   * High-Level & Component Architectures
